@@ -1,0 +1,12 @@
+*.asv
+*.m~
+*.mat
+*.fig
+*.slx.r20*
+*.mdl.r20*
+slprj/
+*.mexa64
+*.mexw64
+*.mexmac
+*.mexmaci64
+*.mlx
